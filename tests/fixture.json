@@ -1,0 +1,40 @@
+{
+  "sampleKind": "none",
+  "sampleFile": "sample.txt",
+  "sampleOptions": {},
+  "mock": {
+    "/rest/bank_code": {
+      "result": [
+        {
+          "code": "088",
+          "name": "신한"
+        },
+        {
+          "code": "035",
+          "name": "제주"
+        }
+      ],
+      "cost": 0
+    }
+  },
+  "expect": {
+    "코드": "088",
+    "금융기관": "신한"
+  },
+  "expectedRows": [
+    {
+      "코드": "088",
+      "금융기관": "신한",
+      "처리상태": "완료"
+    },
+    {
+      "코드": "035",
+      "금융기관": "제주",
+      "처리상태": "완료"
+    }
+  ],
+  "expectedEndpoints": [
+    "/rest/bank_code"
+  ],
+  "expectedFirstParams": {}
+}

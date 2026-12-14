@@ -1,0 +1,39 @@
+{
+  "id": "apick-bank-code-table",
+  "bin": "bank-code-table",
+  "title": "금융기관 코드표 내보내기",
+  "description": "금융기관 코드·이름 표를 내려받아 CSV 로 저장합니다. 정산 시스템 코드 매핑에 씁니다.",
+  "usage": "",
+  "input": {
+    "type": "none"
+  },
+  "options": [],
+  "steps": [
+    {
+      "id": "main",
+      "endpoint": "/rest/bank_code",
+      "params": {}
+    }
+  ],
+  "columns": [
+    {
+      "name": "코드",
+      "path": [
+        "code"
+      ]
+    },
+    {
+      "name": "금융기관",
+      "path": [
+        "name"
+      ]
+    }
+  ],
+  "rows": {
+    "path": [
+      "result"
+    ]
+  },
+  "noInputColumn": true,
+  "defaultFormat": "csv"
+}
